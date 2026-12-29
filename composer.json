@@ -8,7 +8,7 @@
     "rate-limit-dashboard",
     "laravel-rate-limit-dashboard"
   ],
-  "homepage": "https://github.com/satheez/laravel-rate-limit-dashboard",
+  "homepage": "https://satheez.dev/projects/laravel-rate-limit-dashboard/",
   "license": "MIT",
   "type": "library",
   "authors": [
