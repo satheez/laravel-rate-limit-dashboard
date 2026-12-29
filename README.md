@@ -4,6 +4,8 @@
 
 **Visibility and operational controls for Laravel rate-limiting.**
 
+Website: https://satheez.dev/projects/laravel-rate-limit-dashboard/
+
 ![Laravel Rate-Limit Dashboard](docs/assets/banner.png)
 
 [![Tests](https://github.com/satheez/laravel-rate-limit-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/satheez/laravel-rate-limit-dashboard/actions/workflows/tests.yml)
